@@ -1,0 +1,961 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="1e72cd4a-7df5-48de-ac24-4adc29d4d1e0" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Sales_Goals</ID>
+  <Name>Sales_Goals</Name>
+  <CreatedTimestamp>0001-01-01T02:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T02:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="34" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-4468" scrolltop="-527" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="95" x="28205" y="14261" backcolor="2434342" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_date" left="-3354" top="4434" logicalid="17" controlid="1" masterid="0" hint1="0" hint2="0" width="4678" height="5535" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000461200009f150000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="sales_dim_date" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_manager" left="7158" top="-28" logicalid="18" controlid="2" masterid="0" hint1="0" hint2="0" width="3175" height="2667" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000670c00006b0a0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="sales_dim_manager" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="fact_sales" left="4047" top="3938" logicalid="19" controlid="3" masterid="0" hint1="0" hint2="0" width="3133" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00003d0c000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="sales_fact_sales" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_customer" left="-300" top="-139" logicalid="20" controlid="4" masterid="0" hint1="0" hint2="0" width="3217" height="3387" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000910c00003b0d0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="sales_dim_customer" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="fact_goals" left="1573" top="10448" logicalid="21" controlid="5" masterid="0" hint1="0" hint2="0" width="3000" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000003090000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="sales_fact_goals" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_seller" left="6308" top="10515" logicalid="22" controlid="6" masterid="0" hint1="0" hint2="0" width="3000" height="2667" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00006b0a0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="sales_dim_seller" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_product" left="11143" top="7359" logicalid="23" controlid="7" masterid="0" hint1="0" hint2="0" width="3620" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000240e000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="sales_dim_product" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_branch" left="9806" top="3305" logicalid="24" controlid="8" masterid="0" hint1="0" hint2="0" width="3000" height="3387" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00003b0d0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="sales_dim_branch" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline" left="1024" top="3938" logicalid="25" controlid="9" masterid="0" hint1="0" hint2="0" width="3323" height="1463" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="15856113" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_sales_date]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="3" sourceattachpoint="19" destattachpoint="10" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="1324" y="5001" />
+              <point x="2538" y="5001" />
+              <point x="2538" y="4238" />
+              <point x="4047" y="4238" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline" left="1024" top="9002" logicalid="26" controlid="10" masterid="0" hint1="0" hint2="0" width="1799" height="1746" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="15856113" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_goals_date]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="5" sourceattachpoint="35" destattachpoint="2" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="1324" y="9401" />
+              <point x="2523" y="9401" />
+              <point x="2523" y="10448" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline" left="5863" top="2140" logicalid="27" controlid="11" masterid="0" hint1="0" hint2="0" width="2182" height="2098" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="15856113" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_sales_manager]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="3" sourceattachpoint="1" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="7645" y="2639" />
+              <point x="7645" y="3345" />
+              <point x="6163" y="3345" />
+              <point x="6163" y="3938" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline" left="6880" top="3938" logicalid="28" controlid="12" masterid="0" hint1="0" hint2="0" width="3226" height="910" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="15856113" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_sales_brunch]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="8" destid="3" sourceattachpoint="12" destattachpoint="11" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="9806" y="4448" />
+              <point x="8253" y="4448" />
+              <point x="8253" y="4238" />
+              <point x="7180" y="4238" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline" left="4273" top="11851" logicalid="29" controlid="13" masterid="0" hint1="0" hint2="0" width="2335" height="1497" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="15856113" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_goals_seller]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="5" sourceattachpoint="18" destattachpoint="15" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="6308" y="12948" />
+              <point x="5908" y="12948" />
+              <point x="5908" y="12151" />
+              <point x="4573" y="12151" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline" left="6880" top="7260" logicalid="30" controlid="14" masterid="0" hint1="0" hint2="0" width="4563" height="1678" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="15856113" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_sale_product]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="7" destid="3" sourceattachpoint="14" destattachpoint="27" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="11143" y="7659" />
+              <point x="10743" y="7659" />
+              <point x="10743" y="8638" />
+              <point x="7180" y="8638" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline" left="2617" top="605" logicalid="31" controlid="15" masterid="0" hint1="0" hint2="0" width="2746" height="3633" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="15856113" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_sales_customer]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="3" sourceattachpoint="13" destattachpoint="2" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="2917" y="1004" />
+              <point x="5063" y="1004" />
+              <point x="5063" y="3938" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline" left="5313" top="8638" logicalid="32" controlid="16" masterid="0" hint1="0" hint2="0" width="1295" height="3060" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="15856113" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_sales_seller]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="3" sourceattachpoint="12" destattachpoint="5" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="6308" y="11298" />
+              <point x="5613" y="11298" />
+              <point x="5613" y="8938" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-4468</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-527</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>-3354</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>-139</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>95</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T02:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="eab1fd1a-74e7-4673-8baa-a74a2c290324">
+      <ID>Fact Sales</ID>
+      <Name>Fact Sales</Name>
+      <DimensionID>Fact Sales</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="46c9562e-e401-4c73-abec-047cb702cd60">
+          <AttributeID>Sk Sale</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8947a5de-40a6-4412-9061-118909b145e4">
+          <AttributeID>Sk Customer</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a33ef71c-399e-402b-b740-b626e864d6fa">
+          <AttributeID>Sk Branch</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8e541366-a490-4ea1-bfdf-d3e467c8bf6c">
+          <AttributeID>Sk Manager</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c1506a26-c831-4418-8b53-9768de742226">
+          <AttributeID>Sk Seller</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9db985ec-0b82-446d-811b-2b985db09497">
+          <AttributeID>Sk Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="713cbfa2-612f-431a-ac9e-80f47932d5a3">
+          <AttributeID>Sk Product</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="a19797e9-698a-4335-a84b-9f4b40bddea0">
+      <ID>Dim Customer</ID>
+      <Name>Dim Customer</Name>
+      <DimensionID>Dim Customer</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="64bf45ee-bd9e-42e2-871f-884db695158c">
+          <AttributeID>Sk Customer</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c5ed9615-15f9-4c70-8659-eed5c7d890f7">
+          <AttributeID>City Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3d75500f-dbe1-461a-a778-395bd0a9203c">
+          <AttributeID>Customer Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ed734623-c357-4578-bc59-ff4261ad63e6">
+          <AttributeID>Startdate</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b89e5cc2-f4ac-4283-8dcb-13b5798523cb">
+          <AttributeID>Enddate</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e0fc1db1-25a3-4cba-9e71-92dc2be00dc8">
+          <AttributeID>Country Name</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="3e72e5d5-b031-4632-aed8-8874b661f685">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="c54022ee-22d6-4024-aee0-3a314390707e">
+      <ID>Dim Branch</ID>
+      <Name>Dim Branch</Name>
+      <DimensionID>Dim Branch</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="c66c72b0-6fb6-42a4-a425-17e369c27180">
+          <AttributeID>Sk Branch</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5c2a253e-f070-4872-9909-e5075781516f">
+          <AttributeID>Startdate</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="17164294-d75e-4a48-8feb-8ddfbed737dd">
+          <AttributeID>Enddate</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a8223be7-7e08-4687-a789-0421db41d8c5">
+          <AttributeID>City Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="aa4bbdc7-8305-44dc-b692-70ab82418cbe">
+          <AttributeID>Country Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f022dd54-ece7-4866-a497-0d36a2d619bc">
+          <AttributeID>Branch Name</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="94da96bb-7e70-439f-8252-f9ecd05f88eb">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="3a46dd93-9610-4ace-93f5-bb542450f997">
+      <ID>Dim Manager</ID>
+      <Name>Dim Manager</Name>
+      <DimensionID>Dim Manager</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="2ffc568d-5f76-4f37-a4fe-686f6314b81d">
+          <AttributeID>Sk Manager</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="551e5d7b-8ad7-4506-83fd-197c421f6b10">
+          <AttributeID>Manager Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2541d7fa-c61a-4d0c-bd38-80183098bb03">
+          <AttributeID>Startdate</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3eee02f4-71a1-4cd6-ae43-b5af7605b16d">
+          <AttributeID>Enddate</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="33e3c7fc-c121-41bc-9124-ce3b1e2f0e83">
+      <ID>Dim Seller</ID>
+      <Name>Dim Seller</Name>
+      <DimensionID>Dim Seller</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="c673f415-b1a1-4842-a250-69f7221fbbb9">
+          <AttributeID>Sk Seller</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="56301d81-f84a-46ad-8e42-67f671961585">
+          <AttributeID>Seller Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7422ffa9-fabc-489b-a358-0e15e19f4bb9">
+          <AttributeID>Startdate</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="12931d5a-432a-4b77-9f68-1aa130100db6">
+          <AttributeID>Enddate</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="9b8a77b9-5c7a-4480-a3f4-b56e6985ac1e">
+      <ID>Dim Product</ID>
+      <Name>Dim Product</Name>
+      <DimensionID>Dim Product</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="911ca8b0-ac29-4b15-a22a-e79665a7bab4">
+          <AttributeID>Sk Product</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6bf8acbc-8433-4377-b359-ee9060a63499">
+          <AttributeID>Product Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6a97fffc-2907-4414-9999-32db5dfe116b">
+          <AttributeID>Subcatecory Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6bf8f8a8-e194-46de-9762-62bb3606a69d">
+          <AttributeID>Category Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6878afcd-af18-45ca-8431-859a0433934c">
+          <AttributeID>Cost Price</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6e66dfb8-86fc-4383-98cb-ac07a58308a2">
+          <AttributeID>Sell Price</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="64f7be71-81cb-4850-988a-734deec4dec0">
+          <AttributeID>Margin</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="26317485-2398-4820-9aea-4de985073a83">
+          <AttributeID>Sell Price 1</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c9fbc7ba-4222-4383-9ea9-48e22ad7be43">
+          <AttributeID>Margin Rate</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="79657784-2c70-47ed-adb1-717ef5dc31a6">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="46547ad3-0795-47ca-aad2-e6b515624b26">
+      <ID>Dim Date</ID>
+      <Name>Dim Time</Name>
+      <DimensionID>Dim Date</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="b903c037-a152-4266-9b55-a5255a391110">
+          <AttributeID>Sk Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f1bd49a1-4759-4fa0-9ef5-9f54f39105b7">
+          <AttributeID>Day</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2b691c32-b7ce-4067-98b8-df65b520012e">
+          <AttributeID>Week Day Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d2103a1f-47ef-4ee2-98a6-e1e3668904b2">
+          <AttributeID>Month</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a6709971-2ec5-4267-bdcc-92bd6f291624">
+          <AttributeID>Month Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c720c662-8f94-495d-bc7c-83879f97c511">
+          <AttributeID>Quarter Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c9d39841-2309-4ef5-b0dd-1cfcd3189312">
+          <AttributeID>Year</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b50e5fc7-f529-4c39-997e-5da5b97640ca">
+          <AttributeID>MMYYYY</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="cfc73ef6-008d-463d-8682-ef0a51dbaa17">
+          <AttributeID>Is Weekend</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="bdd41483-faad-4af1-9978-9de616d9fb70">
+          <AttributeID>Is Holiday</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0ed2bee5-6f7b-49ca-a1be-50ab5fb5f8a3">
+          <AttributeID>Holiday Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c8750ac7-d7ff-4df1-81e6-7bfc28737f82">
+          <AttributeID>Special Days</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1e5063fb-fa9c-4aa1-be68-29216bda0261">
+          <AttributeID>Quarter</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0c112844-235f-460e-9b3a-cbe4b34b9786">
+          <AttributeID>Week Of Month</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="adb94a35-e525-4d66-8c3e-9144afda77f3">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+        <Hierarchy dwd:design-time-name="2635bde3-a519-4fcb-8fff-9bb00b495b33">
+          <HierarchyID>Hierarchy 1</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="df0eacaa-466e-45eb-b851-5acee339532f">
+      <ID>Fact Sales</ID>
+      <Name>Fact Sales</Name>
+      <CreatedTimestamp>0001-01-01T02:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T02:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T02:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="b0b3ea01-95c8-42ab-b0cd-dc322224b7c4">
+          <ID>Quantity</ID>
+          <Name>Order Quantity</Name>
+          <Source dwd:design-time-name="f00d4d41-db79-48b3-8317-b2e9917a5979">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="94689c8e-fe06-45ac-b554-e5f08f9deb24">
+              <TableID>sales_fact_sales</TableID>
+              <ColumnID>quantity</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0.00;-#,##0.00</FormatString>
+        </Measure>
+        <Measure dwd:design-time-name="ecd1aa52-bc2d-4380-b1f3-a6cdb4703b0c">
+          <ID>Vl Unit</ID>
+          <Name>Unit Value</Name>
+          <Source dwd:design-time-name="24b7f809-21b6-431c-afaf-84d265720172">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="9615f5f6-6a97-4661-83e0-0d35bc44561b">
+              <TableID>sales_fact_sales</TableID>
+              <ColumnID>vl_unit</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0.00;-#,##0.00</FormatString>
+        </Measure>
+        <Measure dwd:design-time-name="2c844c55-00cd-40b0-9edc-b55e491f0923">
+          <ID>Vl Discount</ID>
+          <Name>Discount</Name>
+          <Source dwd:design-time-name="acfaf593-6c09-44ba-81b1-6eaf04c1c011">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="c2126cca-a813-4981-9ae8-a317505ef3d3">
+              <TableID>sales_fact_sales</TableID>
+              <ColumnID>vl_discount</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0.00;-#,##0.00</FormatString>
+        </Measure>
+        <Measure dwd:design-time-name="2d252b67-9cfd-4b91-b4ec-c2b55e967531">
+          <ID>Vl Sale Total</ID>
+          <Name>Sale Value</Name>
+          <Source dwd:design-time-name="25388fec-4502-452c-958e-4836e471bd2c">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="c9fc4a69-2457-401f-8d74-97a40b42eafe">
+              <TableID>sales_fact_sales</TableID>
+              <ColumnID>vl_sale_total</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>Standard</FormatString>
+        </Measure>
+        <Measure dwd:design-time-name="92582829-82da-43d1-93d5-f23ca7e6f4be">
+          <ID>Discount Rate</ID>
+          <Name>Discount Rate</Name>
+          <Source dwd:design-time-name="01f18712-1ce6-40c6-a84e-cd4f7e6cc455">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="49111bfd-e4f9-4200-8158-50e0a6130065">
+              <TableID>sales_fact_sales</TableID>
+              <ColumnID>discount_rate</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>Percent</FormatString>
+        </Measure>
+        <Measure dwd:design-time-name="22a2bb2a-d0b3-4a7d-b9f8-bee3ec202ed6">
+          <ID>Vl Pay Total</ID>
+          <Name>Payment</Name>
+          <Source dwd:design-time-name="eec72e34-0767-4075-9f52-2acc95d8980a">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="1c20fb71-bb43-4672-b6ea-23504fe78387">
+              <TableID>sales_fact_sales</TableID>
+              <ColumnID>vl_pay_total</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0.00;-#,##0.00</FormatString>
+        </Measure>
+        <Measure dwd:design-time-name="23fd72b4-1490-4031-866b-c0546c8769fe">
+          <ID>Fact Sales Count</ID>
+          <Name>Fact Sales Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="d915b75d-84bc-4cf7-96d2-24bd2f987c3b">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="e78db881-30cc-4610-9355-2b06c7aae9e3">
+              <TableID>sales_fact_sales</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Rolap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="78d6cd60-ea04-4fef-8c68-f89e9ad1d2a2">
+          <CubeDimensionID>Fact Sales</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="1b1f6943-326c-45e5-a666-7d5900a2f81d">
+              <AttributeID>Sk Sale</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="900ab58b-09c4-45ae-b60a-3b57b41782bd">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="18b196a1-f631-4975-94f2-43e3aa0d37b6">
+                    <TableID>sales_fact_sales</TableID>
+                    <ColumnID>sk_sale</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="09e6704d-7ae2-4f12-8013-734a27d50f0b">
+          <CubeDimensionID>Dim Customer</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="58359b9f-3b97-4a40-af0b-6553bf892e39">
+              <AttributeID>Sk Customer</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="89f277b6-c34c-44c1-8861-03485091f2f9">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="9537cbe6-193e-4151-bc94-cb5e0d615651">
+                    <TableID>sales_fact_sales</TableID>
+                    <ColumnID>sk_customer</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="11623c50-953c-4a5f-b39a-686f01241751">
+          <CubeDimensionID>Dim Branch</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="6c6c1896-55ed-413a-8cfa-0a89cb38c545">
+              <AttributeID>Sk Branch</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="4019147e-074c-4239-b7c0-b8422094f57d">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e7917014-b791-47bd-9427-c76ff47c4299">
+                    <TableID>sales_fact_sales</TableID>
+                    <ColumnID>sk_branch</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="c78aa415-3952-47d0-ae10-9792657b05b4">
+          <CubeDimensionID>Dim Manager</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="e1231267-90ba-441f-adf3-f49946549fae">
+              <AttributeID>Sk Manager</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="d58174cd-a018-4673-8bb9-d22f0681f2bc">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="02ced0d5-fa08-4ca9-9b28-d15ec0fd1f5f">
+                    <TableID>sales_fact_sales</TableID>
+                    <ColumnID>sk_manager</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="7714aa60-bb47-4cf9-9450-6ff2e93ac786">
+          <CubeDimensionID>Dim Seller</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="94a0dfcd-ea0c-4b0b-8215-7c313e3bf1ea">
+              <AttributeID>Sk Seller</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="4cb98a24-85d5-44ad-b350-7f3132a5bfc4">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="478dbfb8-96db-4a64-bdb5-2f51d36bf668">
+                    <TableID>sales_fact_sales</TableID>
+                    <ColumnID>sk_seller</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="5843055c-14c5-4a1a-a8e3-fd6417528417">
+          <CubeDimensionID>Dim Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="c99ea3fe-d52c-4a6d-ac33-176eaeffb91b">
+              <AttributeID>Sk Date</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="a8606377-2970-42b7-b1a3-eb4e34fd2cc4">
+                  <DataType>Date</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="b22051a9-a903-4bdf-94a6-bb70c7c11b5e">
+                    <TableID>sales_fact_sales</TableID>
+                    <ColumnID>sk_date</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="39eebe86-6fb4-47e8-b836-d1dd7a7808d7">
+          <CubeDimensionID>Dim Product</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="8593ec10-86aa-4524-b9f3-4169d8f7472c">
+              <AttributeID>Sk Product</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="e3ad1632-33ab-43c8-96d0-5d7ed19c223a">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="3b1e42a7-2565-4ad5-a601-984ac9c55efb">
+                    <TableID>sales_fact_sales</TableID>
+                    <ColumnID>sk_product</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+      <ProactiveCaching dwd:design-time-name="d0c2bfcd-68a9-41a8-9a06-fe4bdc16ff4c">
+        <SilenceInterval>-PT1S</SilenceInterval>
+        <Latency>PT0S</Latency>
+        <SilenceOverrideInterval>-PT1S</SilenceOverrideInterval>
+        <ForceRebuildInterval>-PT1S</ForceRebuildInterval>
+        <Enabled>true</Enabled>
+        <AggregationStorage>MolapOnly</AggregationStorage>
+        <Source xsi:type="ProactiveCachingInheritedBinding" dwd:design-time-name="352d29d4-2f5a-49f6-b1ca-d075282a4179">
+          <NotificationTechnique>Server</NotificationTechnique>
+        </Source>
+      </ProactiveCaching>
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="f65476fd-bf00-421e-afc5-b65083dcb83f">
+      <ID>Fact Goals</ID>
+      <Name>Fact Goals</Name>
+      <CreatedTimestamp>0001-01-01T02:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T02:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T02:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="bf3b5151-6c3e-481c-853f-6a727594ef8c">
+          <ID>Vl Goal</ID>
+          <Name>Goal Value</Name>
+          <Source dwd:design-time-name="27163994-095a-4c1c-9a55-c3833a76f33f">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="27fc3422-3da3-4d9b-91d1-ab88fc431544">
+              <TableID>sales_fact_goals</TableID>
+              <ColumnID>vl_goal</ColumnID>
+            </Source>
+          </Source>
+          <FormatString>#,##0.00;-#,##0.00</FormatString>
+        </Measure>
+        <Measure dwd:design-time-name="2b578fc3-26ca-4954-96ea-f9b8a18d8f29">
+          <ID>Fact Goals Count</ID>
+          <Name>Fact Goals Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="4c45db27-bc09-4657-8600-7eb3371caa04">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="e52336df-3a98-4863-b26d-d9799f13d2ba">
+              <TableID>sales_fact_goals</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="71bc61be-75b8-4854-a73f-372f30955a5a">
+          <CubeDimensionID>Dim Seller</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="c5cffa2f-3a69-4c79-b9d3-1d2bbb9c05f3">
+              <AttributeID>Sk Seller</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="ea064d3c-5b12-4b62-a42f-0c66deb72b52">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="b6a89df7-2027-4937-8a12-dd4c8e547992">
+                    <TableID>sales_fact_goals</TableID>
+                    <ColumnID>sk_seller</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="9eaf0b4f-edb7-420c-9950-4f2a5410cac7">
+          <CubeDimensionID>Dim Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="3dbf8dae-8cc8-4949-8067-c4676b84ea27">
+              <AttributeID>Sk Date</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="4553fba7-67c1-423a-bf49-0034dee2b5ef">
+                  <DataType>Date</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="c5c8b39b-7df4-4dbf-9b8c-4c4eebfbed54">
+                    <TableID>sales_fact_goals</TableID>
+                    <ColumnID>sk_date</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="328e11c0-abba-4604-bc3f-a5824bc70ed7">
+    <DataSourceViewID>DSV Sales</DataSourceViewID>
+  </Source>
+  <MdxScripts>
+    <MdxScript dwd:design-time-name="603f2e67-8fc6-403d-83e2-daeb1362f81d">
+      <ID>MdxScript</ID>
+      <Name>MdxScript</Name>
+      <CreatedTimestamp>0001-01-01T02:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T02:00:00Z</LastSchemaUpdate>
+      <Commands>
+        <Command>
+          <Text>CALCULATE;    
+CREATE MEMBER CURRENTCUBE.[Measures].[Debt]
+ AS [Measures].[Sale Value]-[Measures].[Payment], 
+FORMAT_STRING = "Standard", 
+VISIBLE = 1 ,  DISPLAY_FOLDER = 'Calculated';    
+CREATE MEMBER CURRENTCUBE.[Measures].[Average Ticket]
+ AS [Measures].[Sale Value] / [Measures].[Order Quantity], 
+FORMAT_STRING = "Standard", 
+VISIBLE = 1 ,  DISPLAY_FOLDER = 'Calculated';                         
+CREATE MEMBER CURRENTCUBE.[Measures].[Previous Period Sales]
+ AS ([Dim Time].[Calendar].CURRENTMEMBER.PREVMEMBER,[Measures].[Sale Value]), 
+FORMAT_STRING = "#,##0.00;-#,##0.00", 
+VISIBLE = 1 ,  DISPLAY_FOLDER = 'Calculated';      
+CREATE MEMBER CURRENTCUBE.[Measures].[Previous Period Sales Growth]
+ AS iif( ([Dim Time].[Calendar].CURRENTMEMBER,[Measures].[Sale Value]) = 0, 
+     0,
+     ([Dim Time].[Calendar].CURRENTMEMBER,[Measures].[Sale Value])-
+     ([Dim Time].[Calendar].CURRENTMEMBER.PREVMEMBER,[Measures].[Sale Value])
+), 
+FORMAT_STRING = "Currency", 
+VISIBLE = 1 ,  DISPLAY_FOLDER = 'Calculated'  ;        
+CREATE MEMBER CURRENTCUBE.[Measures].[Previous Period Sales Growth Percent]
+ AS IIF([Measures].[Previous Period Sales] = 0, NULL,
+		([Measures].[Previous Period Sales Growth] / [Measures].[Previous Period Sales])), 
+FORMAT_STRING = "Percent", 
+VISIBLE = 1 ,  DISPLAY_FOLDER = 'Calculated';                         
+CREATE MEMBER CURRENTCUBE.[Measures].[Sales Condition]
+ AS case
+	when  [Measures].[Sale Value] &gt; [Measures].[Goal Value] then 'Excelent'
+	when  [Measures].[Sale Value] = [Measures].[Goal Value] then 'Good'
+	when  [Measures].[Sale Value] &lt; [Measures].[Goal Value] then 'No pain no gain'
+	else  'Loss'
+  end, 
+VISIBLE = 1 ,  DISPLAY_FOLDER = 'Calculated';                     
+CREATE MEMBER CURRENTCUBE.[Measures].[Opportunity]
+ AS [Measures].[Sale Value] - [Measures].[Goal Value], 
+FORMAT_STRING = "#,##0.00;-#,##0.00", 
+VISIBLE = 1 ,  DISPLAY_FOLDER = 'Calculated';                     
+CREATE MEMBER CURRENTCUBE.[Measures].[Percent of Goal]
+ AS iif([Measures].[Goal Value] = 0, 
+     Null,
+     ([Measures].[Sale Value] / [Measures].[Goal Value])), 
+FORMAT_STRING = "Percent", 
+VISIBLE = 1 ,  DISPLAY_FOLDER = 'Calculated';    
+CREATE DYNAMIC SET CURRENTCUBE.[Top 10 Branches]
+ AS TopCount
+(
+   [Dim Branch].[Hierarchy].[Branch Name].Members,
+   10,
+   [Measures].[Sale Value]
+);    
+CREATE DYNAMIC SET CURRENTCUBE.[Top 10 Customers]
+ AS TopCount
+(
+   [Dim Customer].[City_Customer].[Customer Name].Members,
+   10,
+   [Measures].[Sale Value]
+); </Text>
+        </Command>
+      </Commands>
+    </MdxScript>
+  </MdxScripts>
+  <Kpis>
+    <Kpi dwd:design-time-name="351cf4f9-3130-4bfc-a17d-a3405cf25cf2">
+      <ID>KPI</ID>
+      <Name>Sales</Name>
+      <AssociatedMeasureGroupID>Fact Sales</AssociatedMeasureGroupID>
+      <Value>[Measures].[Sale Value]</Value>
+      <Goal>[Measures].[Goal Value]</Goal>
+      <Status>case
+    when (kpiValue("Sales") / kpiGoal("Sales") &gt;= 0.95) and (kpiGoal("Sales") &gt; 0) then 1
+    when (kpiValue("Sales") / kpiGoal("Sales") &gt;= 0.85) and (kpiGoal("Sales") &gt; 0) then 0
+    else -1
+end 
+
+</Status>
+      <Trend>CASE  
+  WHEN IsEmpty(ParallelPeriod([Dim Time].[Calendar].[Year],  
+                              1,
+                              [Dim Time].[Calendar].CurrentMember))  
+    THEN 0  
+  WHEN [Measures].[Sale Value] &gt;  
+       (ParallelPeriod([Dim Time].[Calendar].[Year],  
+                        1,
+                        [Dim Time].[Calendar].CurrentMember), 
+                        [Measures].[Sale Value])  
+    THEN 1  
+  WHEN [Measures].[Sale Value] =  
+       (ParallelPeriod([Dim Time].[Calendar].[Year],  
+                       1, 
+                       [Dim Time].[Calendar].CurrentMember), 
+                       [Measures].[Sale Value])  
+    THEN 0  
+  ELSE -1  
+END	
+ 
+
+</Trend>
+      <TrendGraphic>Status Arrow - Ascending</TrendGraphic>
+      <StatusGraphic>Cylinder</StatusGraphic>
+    </Kpi>
+  </Kpis>
+</Cube>
